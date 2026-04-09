@@ -1,6 +1,3 @@
-package org.dromara.common.influxdb;
-
-NEW_FILE_CODE
 package org.dromara.common.influxdb.service;
 
 import com.influxdb.query.FluxRecord;

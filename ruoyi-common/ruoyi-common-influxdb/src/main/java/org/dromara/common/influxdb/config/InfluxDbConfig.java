@@ -8,7 +8,6 @@ import com.influxdb.client.write.api.WriteOptions;
 import com.influxdb.client.QueryApi;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.dromara.common.influxdb.InfluxDbProperties;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

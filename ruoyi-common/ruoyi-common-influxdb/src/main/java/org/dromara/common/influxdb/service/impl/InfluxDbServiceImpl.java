@@ -1,4 +1,4 @@
-package org.dromara.common.influxdb;
+package org.dromara.common.influxdb.service.impl;
 
 NEW_FILE_CODE
 package org.dromara.common.influxdb.service.impl;
