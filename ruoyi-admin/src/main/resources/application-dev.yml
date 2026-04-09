@@ -268,3 +268,21 @@ justauth:
       client-id: 10**********6
       client-secret: 1f7d08**********5b7**********29e
       redirect-uri: ${justauth.address}/social-callback?source=gitea
+--- # 企业微信消息配置
+
+wecom:
+  message:
+    # 是否启用企业微信消息
+    enabled: true
+    # 企业ID
+    corp-id: wwxxxxxxxxxxxxx
+    # 应用密钥
+    corp-secret: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    # 应用ID
+    agent-id: 1000001
+
+ai:
+  provider: qwen
+  qwen:
+    api-key: sk-your-dashscope-api-key
+    model:
